@@ -1,3 +1,3 @@
 Page | Topics
 -----|--------
-(Headers) | (self contained headers)[headers/#selfContainedHeaders]
+(Headers) | [self contained headers](headers/#selfContainedHeaders)
