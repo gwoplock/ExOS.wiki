@@ -1,2 +1,1 @@
-Welcome to the ExOS wiki!
-
+Welcome to the ExOS wiki! We are currently trying to get the wiki up to date and ready for you to use. Please bear with us while we work through this. I would expect the style guide to be done and published by the end of the month. For now please look at the source and try to follow what you see. If you make a PR without following the style we want, we will still reject it but we won't be mad and we understand that we haven't published anything. Just make the changes and we will accept it. 
