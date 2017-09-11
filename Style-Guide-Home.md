@@ -4,7 +4,7 @@
 
 Page | Section
 -----|--------
-Home | [Full Table of Contents]() [General Information]()
+Home | [Full Table of Contents]() [General Information]() [Definitons]()
 [Headers]() | [Self-contained Headers]() [The #define Guard]() [Forward Declarations]() [Inline Functions]() [Name and Order of Includes]()
 [Scoping]() | [Namspaces]() [Unnamed Namespaces]() [static Variables]() [Nonmember, Static Member and Global Functions]() [Local Variables]() [Static and Global Variables]() 
 [Classes]() | [Doing Word in Consructors]() [Implicit Conversions]() [Copyable and Moveable Types]() [Structs VS. Classes]() [Inheritacne]() [Interfaces]() [Operator Overloading]() [Access Control]() [Declaration Order]()
@@ -20,3 +20,16 @@ Home | [Full Table of Contents]() [General Information]()
 
 
 ## General Information
+Welcome to the style guide for ExOS. We are creating this document to standardize our everything. All pull requests will be checked against the guide and any failing to meet the requirements herein will be rejected. While we write this document we will be understanding but we will still request changes to your PR, just make the changes and we will accept it. 
+
+### Getting started
+If you're just getting started with ExOS please pay particular attention to the naming, formatting and comments sections. 
+
+## Definitions
+
+### Camel case
+This casing style is lower first word then every other word has an upper case first letter. I.E.: `thisIsInCamelCase` 
+
+### Paskell case
+
+This casing style is like Camel case but the first letter of every word (including the first) is capitalized. I.E.: `ThisIsInPaskellCase`
